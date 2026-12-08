@@ -1,0 +1,1 @@
+used UV, fast api pydantic , google cloud console
