@@ -1,1 +1,1 @@
-used UV, fast api pydantic , google cloud console
+used UV, fast api pydantic , google cloud console, superbase(posqresql), ,RAG, pydantic AI
